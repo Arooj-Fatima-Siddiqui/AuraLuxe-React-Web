@@ -1,0 +1,87 @@
+/**
+ * Premium Luxury Clothing Store - Responsive CSS Adjustments
+ */
+
+@media (max-width: 991.98px) {
+    /* Navbar Tweak */
+    .mega-menu-content {
+        position: static !important;
+        width: 100% !important;
+        background: transparent !important;
+        backdrop-filter: none !important;
+        border-top: 0 !important;
+        box-shadow: none !important;
+        padding: 0 !important;
+    }
+    
+    .mega-dropdown .dropdown-menu {
+        display: block !important;
+        opacity: 1 !important;
+        visibility: visible !important;
+    }
+    
+    .mega-menu-content .row {
+        margin: 0;
+    }
+    
+    .mega-menu-content col-md-3 {
+        padding: 0;
+    }
+
+    .hero-slider-item {
+        height: 60vh;
+    }
+
+    .hero-content h1 {
+        font-size: 2.25rem !important;
+    }
+    
+    .height-400 {
+        height: 320px !important;
+    }
+}
+
+@media (max-width: 767.98px) {
+    /* Smaller headers */
+    h1 { font-size: 2rem !important; }
+    h2 { font-size: 1.5rem !important; }
+    h3 { font-size: 1.25rem !important; }
+    
+    .announcement-bar {
+        font-size: 0.65rem !important;
+        padding-left: 10px;
+        padding-right: 10px;
+    }
+    
+    .height-400 {
+        height: 280px !important;
+    }
+    
+    .product-actions-bar {
+        position: relative !important;
+        transform: translateY(0) !important;
+        background: var(--secondary-color) !important;
+        border-top: 0 !important;
+        padding: 10px 0 0 0 !important;
+    }
+    
+    /* Grid gap resets for list views */
+    .row-cols-2 > * {
+        padding-left: 6px !important;
+        padding-right: 6px !important;
+    }
+}
+
+@media (max-width: 575.98px) {
+    .hero-slider-item {
+        height: 50vh;
+    }
+    
+    .height-400 {
+        height: 240px !important;
+    }
+    
+    .bottom-bar {
+        text-align: center;
+    }
+}
